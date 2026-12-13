@@ -1,0 +1,33 @@
+# UTF-8
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 1, 0, 0),
+    prodvers=(1, 1, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo(
+      [
+        StringTable(
+          '080404b0',
+          [
+            StringStruct('CompanyName', 'Port Terminator'),
+            StringStruct('FileDescription', '端口终结者 - Windows端口占用查询与结束工具'),
+            StringStruct('FileVersion', '1.1.0'),
+            StringStruct('InternalName', 'port-terminator'),
+            StringStruct('OriginalFilename', 'port-terminator.exe'),
+            StringStruct('ProductName', '端口终结者'),
+            StringStruct('ProductVersion', '1.1.0'),
+            StringStruct('Comments', '一键查询和结束占用端口的进程')
+          ]
+        )
+      ]
+    ),
+    VarFileInfo([VarStruct('Translation', [2052, 1200])])
+  ]
+)
