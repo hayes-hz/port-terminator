@@ -1,5 +1,7 @@
 # 端口终结者 (Port Terminator)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 一键查询/结束占用端口的 Windows 桌面工具, 基于 PyQt5。
 
 ## 功能
